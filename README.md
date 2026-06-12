@@ -4,7 +4,7 @@
 
 ---
 
-Après 7 ans comme infirmière-cheffe, j'ai fait le choix de transformer ce que j'aimais le plus dans mon travail — analyser des données — en métier à part entière.
+Après 7 ans comme infirmière-cheffe, j'ai fait le choix de transformer ce que j'aimais le plus dans mon travail, analyser des données, en métier à part entière.
 
 Je combine une **formation technique solide** (certificat Data Analyst, UCLouvain) avec une **connaissance terrain du secteur santé** : je sais ce que les données représentent concrètement, pas seulement ce qu'elles affichent.
 
