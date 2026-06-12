@@ -17,8 +17,8 @@ Je combine une **formation technique solide** (certificat Data Analyst, UCLouvai
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
-- **Langages :** R (ggplot2, dplyr, tidyr), Python (pandas, matplotlib), SQL
-- **Visualisation :** ggplot2, Power BI, matplotlib
+- **Langages :** R (ggplot2, dplyr, tidyr), Python, SQL
+- **Visualisation :** ggplot2, Power BI
 - **Statistiques :** régression linéaire & logistique, ANOVA, PCA, clustering
 - **Outils :** Git, RStudio, Jupyter Notebook
 
@@ -43,8 +43,8 @@ Je combine une **formation technique solide** (certificat Data Analyst, UCLouvai
 
 ## 📫 Me contacter
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-oceaneborceux-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/oceaneborceux)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-oceaneborceux-0077B5?style=flat&logo=linkedin)](linkedin.com/in/océane-borceux-69287815b)
 
 ---
 
-*Actuellement à la recherche d'un poste junior Data Analyst ou Business Analyst à Bruxelles ou en Wallonie.*
+*Actuellement à la recherche d'un poste junior Data Analyst à Bruxelles ou en Wallonie.*
